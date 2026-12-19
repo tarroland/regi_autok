@@ -1,0 +1,180 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 15px auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas: 
+        "h h"
+        "n n"
+        "a s"
+        "f f";
+    gap: 15px;
+}
+
+header {
+    grid-area: h;
+    padding-top: 10px;
+}
+
+header h1 {
+    color: #00734d;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+nav {
+    grid-area: n;
+    background-color: #00734d;
+    padding: 12px 20px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #8ee5c6;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav ul li a:hover {
+    color: white;
+}
+
+article {
+    grid-area: a;
+}
+
+article h2 {
+    margin-bottom: 15px;
+    color: #00734d;
+    font-size: 20px;
+}
+
+.kartyak {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.kartya {
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    background-color: white;
+    overflow: hidden;
+}
+
+.kartya h2 {
+    background-color: #f8f9fa;
+    color: #00734d;
+    font-size: 15px;
+    font-weight: normal;
+    padding: 12px 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.kartya img {
+    width: 100%;
+    padding: 15px 15px 5px 15px;
+}
+
+.kartya p {
+    padding: 10px 15px 20px 15px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #333;
+}
+
+article ol {
+    padding-left: 25px;
+    font-size: 14px;
+    line-height: 1.7;
+    letter-spacing: 0.4px;
+    word-spacing: 2px;
+    color: #333;
+}
+
+article ol li {
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+th, td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+}
+
+th {
+    border-bottom: 2px solid #333;
+    font-weight: bold;
+    color: #222;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #f2f2f2;
+}
+
+.forras {
+    font-size: 13px;
+    color: #333;
+}
+
+.forras a {
+    color: #0d6efd;
+}
+
+aside {
+    grid-area: s;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+aside img {
+    width: 100%;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 4px;
+    background-color: white;
+}
+
+footer {
+    grid-area: f;
+    text-align: center;
+    padding: 15px;
+    color: #00734d;
+    font-size: 13px;
+}
+
+@media screen and (max-width: 750px) {
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "h"
+            "n"
+            "a"
+            "s"
+            "f";
+    }
+    .kartyak {
+        grid-template-columns: 1fr;
+    }
+}
